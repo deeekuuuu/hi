@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I'm Sorry</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive;
+            background: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow-x: hidden;
+            padding: 20px;
+        }
+
+        .container {
+            text-align: center;
+            width: 100%;
+            max-width: 1200px;
+        }
+
+        .content-wrapper {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .sorry-card {
+            background: white;
+            border-radius: 30px;
+            padding: 40px 30px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+            animation: fadeIn 1s ease-in;
+            flex: 1;
+            min-width: 280px;
+            max-width: 450px;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: scale(0.8);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        h1 {
+            color: #000000;
+            font-size: 48px;
+            margin: 20px 0;
+            text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.4);
+        }
+
+        .message {
+            color: #333333;
+            font-size: 24px;
+            line-height: 1.6;
+            margin: 30px 0;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+        }
+
+        .tap-button {
+            background: linear-gradient(135deg, #333333, #000000);
+            color: white;
+            border: none;
+            padding: 20px 50px;
+            font-size: 24px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-family: 'Comic Sans MS', cursive;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+            transition: all 0.3s ease;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .tap-button:active {
+            transform: scale(0.95);
+        }
+
+        .tap-button.hidden {
+            display: none;
+        }
+
+        .hearts {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .heart {
+            position: absolute;
+            font-size: 30px;
+            animation: float 6s linear infinite;
+            opacity: 0;
+            color: #cccccc;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(100vh) rotate(0deg);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-100px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        .video-box {
+            display: none;
+            background: white;
+            border-radius: 30px;
+            padding: 20px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+            animation: slideIn 0.5s ease-out;
+            flex: 1;
+            min-width: 280px;
+            max-width: 500px;
+        }
+
+        .video-box.active {
+            display: block;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        video {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .timer-text {
+            color: #666666;
+            font-size: 16px;
+            margin-top: 20px;
+            opacity: 0.7;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+        }
+
+        .timer-text.hidden {
+            display: none;
+        }
+
+        @media (max-width: 768px) {
+            .content-wrapper {
+                flex-direction: column;
+            }
+
+            h1 {
+                font-size: 36px;
+            }
+
+            .message {
+                font-size: 20px;
+            }
+
+            .tap-button {
+                padding: 15px 40px;
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="hearts" id="hearts"></div>
+    
+    <div class="container">
+        <div class="content-wrapper">
+            <div class="sorry-card">
+                <h1></h1>
+                <div class="message">
+                    HI. to me bol rha ki soollyyyyyyyy <br>
+                    vo mazak kare the ki kya idk and i dont want to know about THAT <br>
+                    mere ko fark padta he yarr like ki you know i loveee youuuuu par me kya bolta us time etna sab to bol chuka me uske bad me tum aake bole re ki nai rhna to yar ab me tere ko force fullly to pkar ke nai betha sakta me teri bhi life he me jyda se jyda request kar sakta rha lo kyu jare kar ke whatt ever ye kyu bol rha mebr
+                    <br> <br>
+                    to bas yehi bolna tha ki sooryyyyyyy tere pav pakar ke mafi manguu kyaaaaaaaaaaaaaaa vo bhi kar luga tu bole to 
+                    i love youuuuuuu soo much ❤️ 
+                    <br> aur aur aur solly agar me rude hua to ooooo sollyyyy 
+                    <br><br>
+                    Your....  <br>
+                    jo bhi chutiya madrdechod kuch gali me name de to 
+                    <br>
+                    <br>
+                    <br>
+                    aur me ye pikachu ki video kyu laga rha wese idk about it .... :3
+                </div>
+                <button class="tap-button" id="playBtn" onclick="playVideo()">
+                   Tap
+                </button>
+                <div class="timer-text" id="timerText"><span id="countdown"></span>s</div>
+            </div>
+
+            <div class="video-box" id="videoBox">
+                <video id="sorryVideo" controls>
+                    <source src="1113.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Create floating hearts
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.className = 'heart';
+            heart.textContent = '♡';
+            heart.style.left = Math.random() * 100 + '%';
+            heart.style.animationDelay = Math.random() * 2 + 's';
+            heart.style.animationDuration = (Math.random() * 3 + 4) + 's';
+            document.getElementById('hearts').appendChild(heart);
+            
+            setTimeout(() => heart.remove(), 7000);
+        }
+
+        setInterval(createHeart, 500);
+
+        // Auto-play timer
+        let countdown = 120;
+        let autoPlayTimer;
+        let hasInteracted = false;
+
+        function updateCountdown() {
+            countdown--;
+            document.getElementById('countdown').textContent = countdown;
+            
+            if (countdown <= 0) {
+                clearInterval(autoPlayTimer);
+                playVideo();
+            }
+        }
+
+        autoPlayTimer = setInterval(updateCountdown, 1000);
+
+        function playVideo() {
+            if (hasInteracted) return;
+            hasInteracted = true;
+            
+            clearInterval(autoPlayTimer);
+            
+            // Hide button and timer
+            document.getElementById('playBtn').classList.add('hidden');
+            document.getElementById('timerText').classList.add('hidden');
+            
+            // Show video box
+            document.getElementById('videoBox').classList.add('active');
+            
+            // Play video
+            document.getElementById('sorryVideo').play();
+        }
+
+        // Stop timer if user interacts with video
+        document.getElementById('sorryVideo').addEventListener('play', () => {
+            hasInteracted = true;
+            clearInterval(autoPlayTimer);
+        });
+    </script>
+</body>
+</html>
